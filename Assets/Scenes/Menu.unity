@@ -269,7 +269,6 @@ GameObject:
   - component: {fileID: 415205158}
   - component: {fileID: 415205157}
   - component: {fileID: 415205156}
-  - component: {fileID: 415205155}
   - component: {fileID: 415205161}
   m_Layer: 5
   m_Name: Canvas
@@ -278,21 +277,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &415205155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 415205154}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ff711d7365abfd499e915b58c289ca4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  botaoIni: {fileID: 1376178910}
-  botaoSair: {fileID: 1507871197}
-  tempoEspera: 3.2
 --- !u!328 &415205156
 VideoPlayer:
   m_ObjectHideFlags: 0
@@ -313,7 +297,7 @@ VideoPlayer:
   m_AspectRatio: 2
   m_DataSource: 0
   m_TimeUpdateMode: 2
-  m_PlaybackSpeed: 1
+  m_PlaybackSpeed: 0.7
   m_AudioOutputMode: 2
   m_TargetAudioSources:
   - {fileID: 0}
@@ -519,6 +503,7 @@ GameObject:
   m_Component:
   - component: {fileID: 613052868}
   - component: {fileID: 613052867}
+  - component: {fileID: 613052869}
   m_Layer: 0
   m_Name: ControladorMenu
   m_TagString: Untagged
@@ -538,9 +523,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ff711d7365abfd499e915b58c289ca4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  botaoIni: {fileID: 0}
-  botaoSair: {fileID: 0}
-  tempoEspera: 3.2
+--- !u!114 &613052869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 613052866}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee297ddb740b44379040d652817fc012, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  botoes:
+  - {fileID: 1376178910}
+  - {fileID: 1507871197}
+  tempoEspera: 4
 --- !u!4 &613052868
 Transform:
   m_ObjectHideFlags: 0
@@ -663,8 +661,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -9.4617, y: -79.42847}
-  m_SizeDelta: {x: -782.874, y: -493.6958}
+  m_AnchoredPosition: {x: -26, y: -51}
+  m_SizeDelta: {x: -879.0018, y: -569.7372}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1376178912
 MonoBehaviour:
@@ -710,9 +708,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 613052866}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 613052867}
+        m_TargetAssemblyTypeName: scriptMenu, Assembly-CSharp
+        m_MethodName: iniciar
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -813,8 +811,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -996,8 +994,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -9.4678, y: -104.570404}
-  m_SizeDelta: {x: -782.8861, y: -493.7689}
+  m_AnchoredPosition: {x: -26.000977, y: -84.69672}
+  m_SizeDelta: {x: -879, y: -568.3755}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1507871199
 MonoBehaviour:
@@ -1081,9 +1079,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 613052866}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 613052867}
+        m_TargetAssemblyTypeName: scriptMenu, Assembly-CSharp
+        m_MethodName: sair
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1253,6 +1251,6 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1539298559}
-  - {fileID: 613052868}
   - {fileID: 415205160}
   - {fileID: 1202076578}
+  - {fileID: 613052868}

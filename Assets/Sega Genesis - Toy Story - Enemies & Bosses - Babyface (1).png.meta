@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: aac0cf845df2259489350a13ecec28e2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 276
+        width: 112
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f16ec401c4a794d90a20080975d482
+      internalID: -1751494938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 276
+        width: 111
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d463c9088fce254c9d67c558336a5ae
+      internalID: -1323571230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_2
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 277
+        width: 109
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f053b21623f3ee44b210401e9bf5aa9
+      internalID: 1680039913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_3
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 277
+        width: 107
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d092127847844f54a8fd11225f8a6e32
+      internalID: 785835874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_4
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 276
+        width: 106
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5faa6f03b324843419cba60e1a9ff790
+      internalID: -472166762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_5
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 276
+        width: 106
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d33b8197c7da094cb7c72e950a3135e
+      internalID: 491250394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_6
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 276
+        width: 103
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08a67494344af114a9e6b4c24dfabfb8
+      internalID: 1998386061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 230
+        width: 100
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11214c8e91559cc43bdcf31a358a7a13
+      internalID: 334474184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_8
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 138
+        width: 108
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff5cbed49264654087c44c778136f9e
+      internalID: -1049199632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_9
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 230
+        width: 96
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0f4b09c047e5424892607c20d6f3fc3
+      internalID: 78952574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_10
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 229
+        width: 96
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a7c28ac577f0444af3fda879eeb459
+      internalID: 336944102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_11
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 229
+        width: 96
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b193816814defc4468ba0017f6aa9b98
+      internalID: -630285329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_12
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 231
+        width: 94
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d00b9eba6bc18440bc6df14eea38d35
+      internalID: -1367912467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_13
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 230
+        width: 92
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918bb8196694c404f883e933f98bd84d
+      internalID: -448734665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 186
+        width: 91
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0710749a6545846951a8e13e8a4096
+      internalID: -1138943984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_15
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 137
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7134c75432f4c7840b8709122054ee6f
+      internalID: -245435782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_16
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 183
+        width: 94
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad4b2a8bc6db9b47a801f2525922f97
+      internalID: 490379776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_17
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 184
+        width: 97
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 972320fb5d1534340a319a0e3996807f
+      internalID: -1598145725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_18
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 137
+        width: 112
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab6e6a05c06eea40ba859c30c73484c
+      internalID: 1503342826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_19
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 184
+        width: 103
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18cf6bfed0c2fe94b8bc9172cce3d24a
+      internalID: 973074499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 138
+        width: 102
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 501ca76783d7c244b9908d784ac91993
+      internalID: -133419006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_21
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 91
+        width: 104
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd684d9721cf9744be29e63b51b9e4c
+      internalID: 933140889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_22
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 91
+        width: 112
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc29219bfc5f2c84e994891f46486a54
+      internalID: -511773996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_23
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 90
+        width: 113
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0c0cbb81ceaf47489eaedfa9b684bb5
+      internalID: 42573743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_24
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 91
+        width: 112
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7446533884502e048881956140214bc4
+      internalID: -1893672265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_25
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 137
+        width: 102
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4e96e2a05ca6d246b17f9da3ef885e9
+      internalID: 911580654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_26
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 45
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb87a3c34a47ff4494f5c1c7ef66dc1
+      internalID: 309784409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_27
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 44
+        width: 113
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f35ee6a1f7b1cc43804dc48c516cddf
+      internalID: 307509627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_28
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 91
+        width: 103
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d79a1f1dcab6d4ead6a74096ef3908
+      internalID: -2008873106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_29
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 45
+        width: 112
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d986fcb9bdb101b489ee3bd8c50fc7bd
+      internalID: 632986726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_30
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 45
+        width: 112
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bcc0cbde08c4154581c048077b8f25c
+      internalID: 1139616695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_31
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 45
+        width: 111
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce45b934eb70d5747b13c5446b42b8fe
+      internalID: 1540269119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_32
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 45
+        width: 112
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5876a6727ad588409f78713509701a2
+      internalID: 1179553088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_33
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 91
+        width: 111
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1c24ba2eb03d94e93d3f9bd4bb5e22
+      internalID: -1244327142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_34
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 45
+        width: 112
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77db955f4c162f46a1e2c10e51cc5fb
+      internalID: -2070374839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7923a750b59de9748be2ab5ba1c6f992
+      internalID: 1170761842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_36
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 111
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c33d8d1f807f4e4888a1f5937adc713
+      internalID: -905055679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_37
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 111
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fb7d3e835ede2409a8466ed4a55079
+      internalID: 2140956664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_38
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 110
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec8e4a0271bb37488b3086a73cf9302
+      internalID: 485958107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_39
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 0
+        width: 110
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcd6de583a8c1645a89b1f029250c0c
+      internalID: -644285498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_40
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 0
+        width: 111
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf616916b642aea44a6e073556154b8f
+      internalID: 845018678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_0: -1751494938
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_1: -1323571230
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_10: 336944102
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_11: -630285329
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_12: -1367912467
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_13: -448734665
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_14: -1138943984
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_15: -245435782
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_16: 490379776
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_17: -1598145725
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_18: 1503342826
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_19: 973074499
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_2: 1680039913
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_20: -133419006
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_21: 933140889
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_22: -511773996
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_23: 42573743
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_24: -1893672265
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_25: 911580654
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_26: 309784409
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_27: 307509627
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_28: -2008873106
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_29: 632986726
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_3: 785835874
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_30: 1139616695
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_31: 1540269119
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_32: 1179553088
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_33: -1244327142
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_34: -2070374839
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_35: 1170761842
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_36: -905055679
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_37: 2140956664
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_38: 485958107
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_39: -644285498
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_4: -472166762
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_40: 845018678
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_5: 491250394
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_6: 1998386061
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_7: 334474184
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_8: -1049199632
+      Sega Genesis - Toy Story - Enemies & Bosses - Babyface (1)_9: 78952574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

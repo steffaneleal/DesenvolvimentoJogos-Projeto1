@@ -1,0 +1,800 @@
+fileFormatVersion: 2
+guid: 0c950f7371e4af74186e35ac18657da3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 406
+        width: 87
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247cdd7a0a0a4c74b9ae77bcbf9d7cc3
+      internalID: -512522130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_1
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 405
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a258f16a036ec6c4893a4f84e490f0da
+      internalID: 1472644484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 406
+        width: 82
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c0b68c51cde9be4fa56b73e10a0b72d
+      internalID: 1000066638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_3
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 405
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2ec741dfacef094792777733e75fd8c
+      internalID: 184025032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 405
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa52fc6d0f8f34498b14b6774180a56
+      internalID: 551148589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_5
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 309
+        width: 82
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05906d7513a8f434e86e8859e9be285e
+      internalID: 123235161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_6
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 310
+        width: 81
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e4f86922d151848876d0fe035f36a9
+      internalID: 372766401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_7
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 310
+        width: 80
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e9ef9d9573bd643b3ce0dca17cef98
+      internalID: 1269571134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 310
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf42db635f714742aa486680aaa260f
+      internalID: 1094859121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 310
+        width: 80
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39c99fcefeaf6040bad2f6621600fce
+      internalID: -1263690566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 208
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93fdf780179b585458156dc2a25713c1
+      internalID: -1001736921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_11
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 209
+        width: 81
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 975de3fdbaefa254892b94d58c7ea9ef
+      internalID: 131610526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_12
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 210
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe7c5be3c2392144680c86ce37249b7a
+      internalID: -522850190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_13
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 210
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bfd19e97bef1ac4d928fae173f94659
+      internalID: 2010301692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_14
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 210
+        width: 85
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d6305baaf5d944793eafdd6a50a58c
+      internalID: 2031371736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_15
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 110
+        width: 87
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b250f1f7135634ca7de504de5859d1
+      internalID: 102233970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_16
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 110
+        width: 87
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee09921e0c18fd545a1499806b797212
+      internalID: 1323996937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_17
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 110
+        width: 89
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ddf10a810e06fb4f874486469e278f7
+      internalID: 504590367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_18
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 110
+        width: 89
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c103032bb974ce0438ebd03de76d28c5
+      internalID: 2021963158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_19
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 110
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991915d5281b62e488960e337cbf3832
+      internalID: -455469904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_20
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 11
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff7bed85fdd0ab4eacc31cfcc573aba
+      internalID: -1183813502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_21
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 12
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0da99a10e9e2a4c922d9a6880c2ebf
+      internalID: 842290564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 11
+        width: 90
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c5d70a85822dc48a177c610ab32a27
+      internalID: 1530440712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_23
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 11
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05653fbbf6fe7a9418c017cbb336ae32
+      internalID: -1593264399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_24
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 60
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a58f79d18b6694e8fdb98b13879f0d
+      internalID: 776554960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_25
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 45
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b148e1e6b1abaf42b71ef0b6c719b22
+      internalID: 973526986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 14
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c8cbabec603d54ba59ed5a50104253
+      internalID: -363067361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_27
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 30
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 576a0cd58d0795a4f9efafbe96ce065d
+      internalID: 1809469803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_28
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 15
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d990747b224cd4f802a2c31302c841
+      internalID: 110312758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sega Genesis - Toy Story - Enemies & Bosses - Legs_29
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 13
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec779785d234ef4ca5474c0acc786d6
+      internalID: -1309250883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_0: -512522130
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_1: 1472644484
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_10: -1001736921
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_11: 131610526
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_12: -522850190
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_13: 2010301692
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_14: 2031371736
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_15: 102233970
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_16: 1323996937
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_17: 504590367
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_18: 2021963158
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_19: -455469904
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_2: 1000066638
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_20: -1183813502
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_21: 842290564
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_22: 1530440712
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_23: -1593264399
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_24: 776554960
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_25: 973526986
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_26: -363067361
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_27: 1809469803
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_28: 110312758
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_29: -1309250883
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_3: 184025032
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_4: 551148589
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_5: 123235161
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_6: 372766401
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_7: 1269571134
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_8: 1094859121
+      Sega Genesis - Toy Story - Enemies & Bosses - Legs_9: -1263690566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
