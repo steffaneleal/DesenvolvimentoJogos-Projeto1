@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class scriptWoody : MonoBehaviour
 {
@@ -13,6 +14,7 @@ public class scriptWoody : MonoBehaviour
     public float pulo;
     private bool chao;
     private bool direita = true;
+    private bool morto = false;
 
     // Start is called before the first frame update
     void Start()
@@ -33,9 +35,21 @@ public class scriptWoody : MonoBehaviour
         chao = false;     
     }
 
+    // Chame este método sempre que o PC deve morrer (piso destrutivo, NPC, etc).
+    public void Morrer()
+    {
+        if (morto) return; // evita chamar 2x (ex: dois contatos no mesmo frame)
+        morto = true;
+
+        Time.timeScale = 1; // garante que o jogo não fique travado (ex: se estava pausado)
+        SceneManager.LoadScene(2); // GameOver
+    }
+
     // Update is called once per frame
     void Update()
     {
+        if (morto) return; // trava o controle do Woody assim que ele morre
+
         float x = Input.GetAxis("Horizontal");
 
         if (x == 0)
