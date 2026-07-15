@@ -4,18 +4,44 @@ using UnityEngine;
 
 public class scriptCamera : MonoBehaviour
 {
-    public GameObject woody;
-    public float offSetY;
+    public Transform target;
+    public float offSetY = 3f;
+    public float minX = -10f;
 
-    // Start is called before the first frame update
     void Start()
     {
-        offSetY = 3;
+        if (target == null)
+        {
+            target = FindObjectOfType<scriptWoody>()?.transform;
+        }
+
+        if (target == null)
+        {
+            GameObject woodyObject = GameObject.Find("woody");
+            if (woodyObject != null)
+            {
+                target = woodyObject.transform;
+            }
+        }
+
+        if (target == null)
+        {
+            GameObject playerObject = GameObject.FindWithTag("Player");
+            if (playerObject != null)
+            {
+                target = playerObject.transform;
+            }
+        }
     }
 
-    // Update is called once per frame
-    void Update()
+    void LateUpdate()
     {
-        transform.position = new Vector3(woody.transform.position.x, woody.transform.position.y + offSetY, -10);
+        if (target == null)
+        {
+            return;
+        }
+
+        float desiredX = Mathf.Max(target.position.x, minX);
+        transform.position = new Vector3(desiredX, target.position.y + offSetY, -10f);
     }
 }
